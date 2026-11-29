@@ -1,0 +1,6 @@
+{
+ "source": "Derived from Nationalbank FX and OECD CPI",
+ "freq": "monthly",
+ "note": "Derived: USD-per-DKK x (Danish CPI / US CPI), indexed so the Jan 1996 - Dec 2025 average = 100. OECD CPI. CPI source: DNK: COICOP 2018 linked to 1999, USA: COICOP 1999 only (DNK: Jan 1995-Oct 2026, 0 of 360 base months missing; USA: Jan 1995-Oct 2026, 1 of 360 base months missing). No CPI available for Oct 2025: excluded from the average and shown as a gap. Exchange-rate note: USD per 1 DKK (inverted from the Nationalbank's DKK-per-USD quote).",
+ "fetched_at": "2026-11-29T23:16:17+00:00"
+}
