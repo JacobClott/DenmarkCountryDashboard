@@ -2,5 +2,5 @@
  "source": "Eurostat (prc_hicp_minr, TOT_X_NRG_FOOD)",
  "freq": "monthly",
  "note": "HICP 'Overall index excluding energy, food, alcohol and tobacco'; annual rate of change.",
- "fetched_at": "2026-12-10T22:52:34+00:00"
+ "fetched_at": "2026-12-11T23:37:04+00:00"
 }
