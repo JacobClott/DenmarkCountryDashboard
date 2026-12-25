@@ -1,6 +1,6 @@
 {
  "source": "Eurostat (namq_10_gdp)",
  "freq": "quarterly",
- "note": "Seasonally adjusted, chain-linked volumes; growth computed from levels. Fallback in use - Statistics Denmark NKN1 failed (Network error for https://api.statbank.dk/v1/tableinfo: HTTPSConnectionPool(host='api.statbank.dk', port=443): Max retries exceeded with url: /v1/tableinfo (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.statbank.dk', port=443) at 0x7f6c0359be90>, 'Connection to api.statbank.dk timed out. (connect timeout=45)')))",
- "fetched_at": "2026-12-24T13:59:17+00:00"
+ "note": "Seasonally adjusted, chain-linked volumes; growth computed from levels. Fallback in use - Statistics Denmark NKN1 failed (Network error for https://api.statbank.dk/v1/tableinfo: HTTPSConnectionPool(host='api.statbank.dk', port=443): Max retries exceeded with url: /v1/tableinfo (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.statbank.dk', port=443) at 0x7f01e919f920>, 'Connection to api.statbank.dk timed out. (connect timeout=45)')))",
+ "fetched_at": "2026-12-25T13:55:51+00:00"
 }
