@@ -1,6 +1,6 @@
 {
  "source": "ECB euro reference rates (cross rate)",
  "freq": "daily",
- "note": "USD per 1 DKK via EUR cross; history starts 1999. Fallback in use - Nationalbank DNVALD failed (Network error for https://api.statbank.dk/v1/tableinfo: HTTPSConnectionPool(host='api.statbank.dk', port=443): Max retries exceeded with url: /v1/tableinfo (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.statbank.dk', port=443) at 0x7f3a00a71190>, 'Connection to api.statbank.dk timed out. (connect timeout=45)')))",
- "fetched_at": "2026-12-28T16:49:52+00:00"
+ "note": "USD per 1 DKK via EUR cross; history starts 1999. Fallback in use - Nationalbank DNVALD failed (Network error for https://api.statbank.dk/v1/tableinfo: HTTPSConnectionPool(host='api.statbank.dk', port=443): Max retries exceeded with url: /v1/tableinfo (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.statbank.dk', port=443) at 0x7f0b4d87f050>, 'Connection to api.statbank.dk timed out. (connect timeout=45)')))",
+ "fetched_at": "2026-12-29T15:08:16+00:00"
 }
